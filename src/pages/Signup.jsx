@@ -2,6 +2,7 @@ import { useState } from "react";
 import { FiEyeOff } from "react-icons/fi";
 import { FiEye } from "react-icons/fi";
 import { MdLockOutline } from "react-icons/md";
+import { Link } from "react-router";
 
 const Signup = () => {
   const [showPassword, setShowPassword] = useState(false);
@@ -59,6 +60,7 @@ const Signup = () => {
             Continue
           </button>
         </div>
+          <p className="mx-12 mt-6 text-xl">Already have an account? <Link to="/login"  className="text-[#9d5c8d]">Login</Link></p>
       </form>
     </div>
   );
